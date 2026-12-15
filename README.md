@@ -82,6 +82,8 @@ Credencial descoberta com acesso ao compartilhamento administrativo **ADMIN$**.
 
 > **Password spraying:** usando `-p user` (uma senha única) em vez de `-P` (lista), também foi possível descobrir a credencial `user:user`, testando uma senha comum em vários usuários sem bloquear contas.
 
+![Password spraying SMB](images/medusa-smb-spraying.png)
+
 ## 6. Validação de acesso (smbclient)
 
 ```bash
