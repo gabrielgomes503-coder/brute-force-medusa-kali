@@ -1,0 +1,7 @@
+msfadmin
+123456
+password
+admin
+root
+service
+
